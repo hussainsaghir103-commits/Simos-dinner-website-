@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Simos Diner</title>
+<meta name="description" content="Full menu at Simos Diner: breakfast, Greek plates, sandwiches, daily steam table specials, and desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 8h13a3 3 0 0 1 3 3 3 3 0 0 1-3 3h-1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M4 8v8a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M7 4c0 1-1 1-1 2M10 4c0 1-1 1-1 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      Simos Diner
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" id="navToggle"><span></span></button>
+    <nav class="links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="current">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Hours &amp; Location</a>
+      <a class="call-btn" href="tel:+17136975553">(713) 697-5553</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">The Full Menu</span>
+      <h1>Order pad, honest prices.</h1>
+      <p>Breakfast served 6–11 AM, lunch 11 AM–3 PM, Monday through Saturday. Daily steam table specials vary — call ahead if you're chasing a favorite.</p>
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="wrap">
+      <div class="menu-grid">
+        <div class="menu-col reveal">
+          <h3>Breakfast</h3>
+          <div class="menu-item"><span class="name">Simo's Special</span><span class="tag">3 eggs, bacon, sausage, hash browns or grits, pancakes</span></div>
+          <div class="menu-item"><span class="name">Western Omelet</span><span class="tag">ham, peppers, onions</span></div>
+          <div class="menu-item"><span class="name">Greek Omelet</span><span class="tag">feta, spinach, tomato</span></div>
+          <div class="menu-item"><span class="name">Biscuits &amp; Sausage Gravy</span><span class="tag">house-made</span></div>
+          <div class="menu-item"><span class="name">French Toast</span><span class="tag">griddled</span></div>
+          <div class="menu-item"><span class="name">Buttermilk Pancakes</span><span class="tag">short or full stack</span></div>
+          <div class="menu-item"><span class="name">Grits or Hash Browns</span><span class="tag">your choice</span></div>
+        </div>
+        <div class="menu-col reveal">
+          <h3>Greek Plates</h3>
+          <div class="menu-item"><span class="name">Souvlaki Plate</span><span class="tag">grilled, rice, salad</span></div>
+          <div class="menu-item"><span class="name">Gyro Plate</span><span class="tag">rice, salad, tzatziki</span></div>
+          <div class="menu-item"><span class="name">Gyro Sandwich</span><span class="tag">pita, tzatziki</span></div>
+          <div class="menu-item"><span class="name">Greek Salad</span><span class="tag">feta, olives</span></div>
+          <div class="menu-item"><span class="name">Chef Salad</span><span class="tag">house greens</span></div>
+        </div>
+        <div class="menu-col reveal">
+          <h3>Sandwiches &amp; Lunch</h3>
+          <div class="menu-item"><span class="name">Patty Melt</span><span class="tag">grilled onions, rye</span></div>
+          <div class="menu-item"><span class="name">Hamburger Deluxe</span><span class="tag">fries</span></div>
+          <div class="menu-item"><span class="name">French Dip</span><span class="tag">au jus</span></div>
+          <div class="menu-item"><span class="name">Hot Roast Beef</span><span class="tag">open-face</span></div>
+          <div class="menu-item"><span class="name">Hot Turkey Sandwich</span><span class="tag">open-face</span></div>
+          <div class="menu-item"><span class="name">Ham &amp; Cheese</span><span class="tag">grilled or cold</span></div>
+          <div class="menu-item"><span class="name">Steak Sandwich</span><span class="tag">classic</span></div>
+        </div>
+        <div class="menu-col reveal">
+          <h3>Daily Steam Table</h3>
+          <div class="menu-item"><span class="name">Chicken &amp; Dumplings</span><span class="tag">rotating special</span></div>
+          <div class="menu-item"><span class="name">Beef Stew</span><span class="tag">rotating special</span></div>
+          <div class="menu-item"><span class="name">Fried Catfish</span><span class="tag">3 veggies, roll</span></div>
+          <div class="menu-item"><span class="name">Sausage Patty</span><span class="tag">a la carte</span></div>
+        </div>
+      </div>
+
+      <div class="menu-grid" style="margin-top:56px;">
+        <div class="menu-col reveal">
+          <h3>Something Sweet</h3>
+          <div class="menu-item"><span class="name">Apple Pie</span><span class="tag">a la mode</span></div>
+          <div class="menu-item"><span class="name">Cheesecake</span><span class="tag">slice</span></div>
+          <div class="menu-item"><span class="name">Lemon Pie</span><span class="tag">tangy</span></div>
+        </div>
+      </div>
+
+      <p style="margin-top:48px; color:var(--espresso-soft); font-size:0.9rem;">Menu items and availability may vary by day. Confirmed prices available in-house or by phone at <a href="tel:+17136975553" style="color:var(--teal); font-weight:700;">(713) 697-5553</a>.</p>
+    </div>
+  </section>
+</main>
+
+<div class="checker"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">Simos Diner</div>
+      <div class="footer-cols">
+        <div><h4>Visit</h4><p>5004 N Shepherd Dr</p><p>Houston, TX 77018</p></div>
+        <div><h4>Contact</h4><a href="tel:+17136975553">(713) 697-5553</a></div>
+        <div><h4>Hours</h4><p>Mon – Sat · 6 AM – 3 PM</p><p>Sunday · Closed</p></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Simos Diner. Where the working people eat.</span>
+      <span>Independence Heights, Houston, TX</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
